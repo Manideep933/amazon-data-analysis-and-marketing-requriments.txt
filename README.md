@@ -1,0 +1,1 @@
+# amazon-data-analysis-and-marketing-requriments.txt
